@@ -1,0 +1,34 @@
+using System;
+
+namespace StudentDemographics
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+         
+            int studentID = 24857682;
+            string fullName = "Angel Mey B. Diolin";
+            string nickName = "Gelly";
+            string gender = "Female";
+            int yearLevel = 2;
+            string homeLocation = "Buhisan Sitio Poso, Cebu City";
+            string course = "Bachelor of Science in Information Technology";
+            string mobileNo = "09760087052";
+            string personalEmail = "angeldiolin43@gmail.com";
+
+
+            Console.WriteLine("Demographics Program by [Angel Mey Diolin]");
+            Console.WriteLine();
+
+            Console.WriteLine("Student ID: " + studentID);
+            Console.WriteLine("Full Name: " + fullName);
+            Console.WriteLine("Nick Name: " + nickName);
+            Console.WriteLine("Gender: " + gender);
+            Console.WriteLine("Year Level: " + yearLevel);
+            Console.WriteLine("Home Location: " + homeLocation);
+            Console.WriteLine("Course: " + course);
+            Console.WriteLine("Mobile No: " + mobileNo);
+            Console.WriteLine("Personal Email: " + personalEmail);
+        }
+    }
