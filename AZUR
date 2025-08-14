@@ -1,0 +1,29 @@
+using System;
+
+public class Program
+{
+    public static void Main(string[] args)
+    {
+        string studentID = "21499603";
+        string fullName = "Justin Ayra S. Azur";
+        string nickName = "Ayra";
+        string gender = "Female";
+        string yearLevel = "3rd Year";
+        string homeLocation = "Tisa, Cebu City, Philippines";
+        string course = "Bachelor of Science in Information Technology";
+        string mobileNo = "+639948789484";
+        string personalEmail = "justinayraazur15@gmail.com";
+        
+        Console.WriteLine("Demographics program by John Micheal Reyes");
+        Console.WriteLine();
+        Console.WriteLine($"Student ID    : {studentID}");
+        Console.WriteLine($"Full Name     : {fullName}");
+        Console.WriteLine($"Nick Name     : {nickName}");
+        Console.WriteLine($"Gender        : {gender}");
+        Console.WriteLine($"Year Level    : {yearLevel}");
+        Console.WriteLine($"Home Location : {homeLocation}");
+        Console.WriteLine($"Course        : {course}");
+        Console.WriteLine($"Mobile No.    : {mobileNo}");
+        Console.WriteLine($"Personal Email: {personalEmail}");
+    }
+}
