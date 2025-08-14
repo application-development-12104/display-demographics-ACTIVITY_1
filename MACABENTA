@@ -1,0 +1,29 @@
+using System;
+
+class Program
+{
+    static void Main()
+    {
+        Console.WriteLine("Demographics Program by [Mary Rose C. Macabenta]\n");
+
+        string studentID = "23796261";
+        string fullName = "Mary Rose C. Macabenta";
+        string nickName = "Mary";
+        string gender = "Female";
+        string yearLevel = "2nd Year";
+        string homeLocation = "Capitol Site, Cebu City";
+        string course = "Bachelor of Science in Information Technology";
+        string mobileNo = "+639296216255";
+        string personalEmail = "macabentamaryrosecastro@gmail.com";
+
+        Console.WriteLine("Student ID      : " + studentID);
+        Console.WriteLine("Full Name       : " + fullName);
+        Console.WriteLine("Nick Name       : " + nickName);
+        Console.WriteLine("Gender          : " + gender);
+        Console.WriteLine("Year Level      : " + yearLevel);
+        Console.WriteLine("Home Location   : " + homeLocation);
+        Console.WriteLine("Course          : " + course);
+        Console.WriteLine("Mobile No.      : " + mobileNo);
+        Console.WriteLine("Personal Email  : " + personalEmail);
+    }
+}
