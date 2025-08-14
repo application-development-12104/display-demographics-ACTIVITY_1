@@ -1,0 +1,35 @@
+using System;
+
+public class HelloWorld
+{
+    static void Main(string[] args)
+    {
+        string studentID;
+        string fullName;
+        string nickName;
+        string yearLevel;
+        string homeLocation;
+        string course;
+        string mobileNo;
+        string personalEmail;
+
+        studentID = "18798959";
+        fullName = "Ronneil Dave Gonzaga";
+        nickName = "Deeeyb";
+        yearLevel = "2nd Year";
+        homeLocation = "La Guardia St. Lahug Cebu City";
+        course = "BSIT";
+        mobileNo = "+639933013876";
+        personalEmail = "mingkay093@gmail.com";
+
+        Console.WriteLine("Student Demographic Information");
+        Console.WriteLine("Student ID: " + studentID);
+        Console.WriteLine("Full Name: " + fullName);
+        Console.WriteLine("Nick Name: " + nickName);
+        Console.WriteLine("Year Level: " + yearLevel);
+        Console.WriteLine("Course: " + course);
+        Console.WriteLine("Home Location: " + homeLocation);
+        Console.WriteLine("Mobile No.: " + mobileNo);
+        Console.WriteLine("Personal Email: " + personalEmail);
+    }
+}
