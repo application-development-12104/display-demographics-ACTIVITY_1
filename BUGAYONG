@@ -1,0 +1,30 @@
+using System;
+
+public class Activity1
+{
+    public static void Main(string[] args)
+    {
+        string studentID = "15445083";
+        string fullName = "Jan Philip Bugayong";
+        string nickName = "Philip";
+        string gender = "Male";
+        string yearLevel = "3rd Year";
+        string homeLocation = "596-C C. Padilla St., Mambaling, Cebu City";
+        string course = "Bachelor of Science in Information Technology";
+        string mobileNo = "+639478506154";
+        string personalEmail = "bugayongjanphilip@gmail.com";
+        
+        Console.WriteLine("Demographics Program by Jan Philip Bugayong");
+        Console.WriteLine("");
+        Console.WriteLine("Student ID      : " + studentID);
+        Console.WriteLine("Full Name       : " + fullName);
+        Console.WriteLine("Nick Name       : " + nickName);
+        Console.WriteLine("Gender          : " + gender);
+        Console.WriteLine("Year Level      : " + yearLevel);
+        Console.WriteLine("Home Location   : " + homeLocation);
+        Console.WriteLine("Course          : " + course);
+        Console.WriteLine("Mobile No.      : " + mobileNo);
+        Console.WriteLine("Personal Email  : " + personalEmail);
+
+    }
+}
